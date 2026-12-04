@@ -8,39 +8,39 @@
       "id": 741,
       "main": "Fog",
       "description": "fog",
-      "icon": "50d"
+      "icon": "50n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 6.11,
-    "feels_like": 4.16,
-    "temp_min": 5.28,
-    "temp_max": 7.34,
-    "pressure": 1035,
-    "humidity": 96,
-    "sea_level": 1035,
-    "grnd_level": 1026
+    "temp": 5.82,
+    "feels_like": 4.26,
+    "temp_min": 4.28,
+    "temp_max": 6.96,
+    "pressure": 1036,
+    "humidity": 94,
+    "sea_level": 1036,
+    "grnd_level": 1028
   },
-  "visibility": 250,
+  "visibility": 6000,
   "wind": {
-    "speed": 2.57,
-    "deg": 150
+    "speed": 2.06,
+    "deg": 60
   },
   "clouds": {
-    "all": 100
+    "all": 20
   },
-  "dt": 1796290331,
+  "dt": 1796367249,
   "sys": {
     "type": 2,
     "id": 2012208,
     "country": "FR",
-    "sunrise": 1796282705,
-    "sunset": 1796313357
+    "sunrise": 1796369178,
+    "sunset": 1796399732
   },
   "timezone": 3600,
   "id": 2988507,
   "name": "Paris",
   "cod": 200,
-  "_last_updated_utc": "2026-12-03T09:36:20.544Z"
+  "_last_updated_utc": "2026-12-04T07:01:13.026Z"
 }
