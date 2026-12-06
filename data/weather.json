@@ -8,19 +8,19 @@
       "id": 804,
       "main": "Clouds",
       "description": "overcast clouds",
-      "icon": "04n"
+      "icon": "04d"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 5.04,
-    "feels_like": 2.15,
-    "temp_min": 4.01,
-    "temp_max": 5.76,
-    "pressure": 1037,
-    "humidity": 87,
-    "sea_level": 1037,
-    "grnd_level": 1029
+    "temp": 3.71,
+    "feels_like": 0.53,
+    "temp_min": 2.99,
+    "temp_max": 4.36,
+    "pressure": 1039,
+    "humidity": 85,
+    "sea_level": 1039,
+    "grnd_level": 1031
   },
   "visibility": 10000,
   "wind": {
@@ -30,7 +30,7 @@
   "clouds": {
     "all": 100
   },
-  "dt": 1796519426,
+  "dt": 1796549951,
   "sys": {
     "type": 2,
     "id": 2012208,
@@ -42,5 +42,5 @@
   "id": 2988507,
   "name": "Paris",
   "cod": 200,
-  "_last_updated_utc": "2026-12-06T01:20:53.307Z"
+  "_last_updated_utc": "2026-12-06T09:40:18.037Z"
 }
