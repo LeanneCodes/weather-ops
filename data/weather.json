@@ -5,32 +5,32 @@
   },
   "weather": [
     {
-      "id": 803,
-      "main": "Clouds",
-      "description": "broken clouds",
-      "icon": "04n"
+      "id": 701,
+      "main": "Mist",
+      "description": "mist",
+      "icon": "50n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 9.94,
-    "feels_like": 7.66,
-    "temp_min": 9.1,
-    "temp_max": 10.77,
+    "temp": 10,
+    "feels_like": 7.95,
+    "temp_min": 9.56,
+    "temp_max": 10.43,
     "pressure": 1028,
-    "humidity": 91,
+    "humidity": 93,
     "sea_level": 1028,
     "grnd_level": 1020
   },
-  "visibility": 10000,
+  "visibility": 4900,
   "wind": {
-    "speed": 4.63,
-    "deg": 250
+    "speed": 4.12,
+    "deg": 270
   },
   "clouds": {
-    "all": 75
+    "all": 100
   },
-  "dt": 1798155909,
+  "dt": 1798170727,
   "sys": {
     "type": 2,
     "id": 2012208,
@@ -42,5 +42,5 @@
   "id": 2988507,
   "name": "Paris",
   "cod": 200,
-  "_last_updated_utc": "2026-12-24T23:50:47.658Z"
+  "_last_updated_utc": "2026-12-25T03:54:40.193Z"
 }
